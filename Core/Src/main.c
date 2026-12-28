@@ -97,6 +97,8 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+    HAL_GPIO_WritePin(GPIOC, GPIO_PIN_13, GPIO_PIN_RESET); // 设置 PC13 输出低电平
+    HAL_Delay(5000);                          
     HAL_GPIO_TogglePin(GPIOC, GPIO_PIN_13);  // 翻转 PC13 电平
     HAL_Delay(1000);                          // 每 1000ms 翻转一次 = 1秒闪烁一次
   }
